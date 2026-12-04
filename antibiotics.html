@@ -35,7 +35,7 @@ details[open] .arrow{transform:rotate(90deg)}
 .row{display:flex;gap:9px;padding:8px 0;border-bottom:1px solid var(--line)}
 .row:last-child{border-bottom:none}
 .tag{flex:0 0 92px;font-size:11px;font-weight:700;padding:5px 7px;border-radius:8px;text-align:center;height:fit-content;line-height:1.3;color:#fff}
-.tag.crcl{background:var(--crcl)}.tag.hd{background:var(--hd)}.tag.std{background:var(--std)}
+.tag.crcl{background:var(--crcl)}.tag.hd{background:var(--hd)}.tag.std{background:var(--std)}.tag.note{background:var(--warn)}
 .dose{flex:1;font-size:13.5px;white-space:pre-line;word-break:break-word}
 .dose.nd{color:var(--muted);font-style:italic}
 .foot{color:var(--muted);font-size:11px;padding:20px 16px;text-align:center;line-height:1.6}
@@ -46,7 +46,7 @@ details[open] .arrow{transform:rotate(90deg)}
 <body>
 <header>
   <h1>항생제 Renal Dose <span class="pill">MOBILE</span></h1>
-  <div class="meta">일산백병원 항생제 적정사용관리팀 · 2026.03.19 · 총 45종</div>
+  <div class="meta">일산백병원 항생제 적정사용관리팀 · 2026.03.19 · 총 46종</div>
   <input class="search" id="q" placeholder="Search (English): e.g. vanco, mero, cefepime" autocomplete="off">
   <div class="chips" id="chips"><div class="chip active" data-c="전체">전체</div>
 <div class="chip" data-c="Aminopenicillin">Aminopenicillin</div>
@@ -66,10 +66,11 @@ details[open] .arrow{transform:rotate(90deg)}
 <div class="chip" data-c="Sulfonamides">Sulfonamides</div>
 <div class="chip" data-c="Polymyxins">Polymyxins</div>
 <div class="chip" data-c="Imidazole derivative">Imidazole derivative</div>
-<div class="chip" data-c="Lipopeptide">Lipopeptide</div></div>
+<div class="chip" data-c="Lipopeptide">Lipopeptide</div>
+<div class="chip" data-c="경구 항생제">경구 항생제</div></div>
 </header>
 <div class="wrap">
-  <div class="count" id="count">45종 표시</div>
+  <div class="count" id="count">46종 표시</div>
   <div id="list">
 <div class="classhdr" data-cls="Aminopenicillin">Aminopenicillin</div>
 <details class="card" data-cls="Aminopenicillin" data-hay="ampicillin  penbrex 500mg aminopenicillin"><summary class="chead"><div class="info"><div class="dname">ampicillin</div><div class="dprod">💊 Penbrex 500mg</div></div><div class="arrow">▶</div></summary><div class="cbody"><div class="rgrp"><div class="row"><div class="tag crcl">CrCl &gt;50</div><div class="dose">1-2g q4-6h</div></div><div class="row"><div class="tag crcl">CrCl 30-50</div><div class="dose">1-2g q6-8h</div></div><div class="row"><div class="tag crcl">CrCl 10-30</div><div class="dose">1-2g q8-12h</div></div><div class="row"><div class="tag crcl">CrCl &lt;10</div><div class="dose">1-2g q12-24h</div></div><div class="row"><div class="tag hd">HD</div><div class="dose">1-2g q12h
@@ -237,6 +238,9 @@ On HD days: give supplemental dose of 40-50mg after a 3-4hr session. Give this s
 (dose AD)</div></div><div class="row"><div class="tag hd">CAPD</div><div class="dose">500mg q6h</div></div><div class="row"><div class="tag hd">CRRT</div><div class="dose">500mg q6h</div></div></div></div></details>
 <div class="classhdr" data-cls="Lipopeptide">Lipopeptide</div>
 <details class="card" data-cls="Lipopeptide" data-hay="daptomycin for ssti dapto 350mg, sagent daptomycin 350mg lipopeptide"><summary class="chead"><div class="info"><div class="dname">daptomycin</div><div class="dsub">for SSTI</div><div class="dprod">💊 Dapto 350mg, Sagent Daptomycin 350mg</div></div><div class="arrow">▶</div></summary><div class="cbody"><div class="rgrp"><div class="row"><div class="tag crcl">CrCl ≥30</div><div class="dose">6-10mg/kg q24h</div></div><div class="row"><div class="tag crcl">CrCl &lt;30</div><div class="dose">6-10mg/kg q48h</div></div><div class="row"><div class="tag hd">HD</div><div class="dose">6-10mg/kg q48h (AD), if planned next dialysis is 72hr away, give 9-15mg/kg</div></div><div class="row"><div class="tag hd">CAPD</div><div class="dose">6-10mg/kg q48h</div></div><div class="row"><div class="tag hd">CRRT</div><div class="dose">6-8mg/kg q24h</div></div></div></div></details>
+<div class="classhdr" data-cls="경구 항생제">경구 항생제</div>
+<details class="card" data-cls="경구 항생제" data-hay="vancomycin po oral c. difficile c.difficile cdi clostridioides vancozine 125mg 경구 항생제"><summary class="chead"><div class="info"><div class="dname">vancomycin (PO)</div><div class="dsub">C. difficile infection</div><div class="dprod">💊 Vancozine 125mg</div></div><div class="arrow">▶</div></summary><div class="cbody"><div class="rgrp"><div class="row"><div class="tag std">용법</div><div class="dose">125mg PO qid</div></div><div class="row"><div class="tag std">기간</div><div class="dose">10-14일</div></div><div class="row"><div class="tag note">F/U</div><div class="dose">C. difficile f/u 검사 안 함
+증상 호전 시 치료 종결</div></div></div></div></details>
   </div>
   <div class="empty hide" id="empty">검색 결과가 없습니다.</div>
 </div>
