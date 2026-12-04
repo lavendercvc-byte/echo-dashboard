@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>병동 처방 팁</title>
+<style>
+:root{--bg:#f1f5f9;--card:#fff;--line:#e2e8f0;--text:#0f172a;--muted:#64748b;--accent:#0284c7;--crcl:#2563eb;--hd:#7c3aed;--std:#16a34a;--warn:#d97706}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Apple SD Gothic Neo","Malgun Gothic",sans-serif;background:var(--bg);color:var(--text);font-size:15px;line-height:1.45;padding-bottom:60px}
+header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.97);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:12px 14px 8px;box-shadow:0 1px 6px rgba(15,23,42,.05)}
+h1{margin:0;font-size:16px;font-weight:700;display:flex;align-items:center;gap:8px}
+h1 .pill{background:var(--accent);color:#fff;font-size:10px;padding:2px 7px;border-radius:20px;font-weight:700}
+.meta{color:var(--muted);font-size:11px;margin-top:2px}
+.search{width:100%;margin-top:10px;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;color:var(--text);font-size:15px;outline:none}
+.search:focus{border-color:var(--accent);box-shadow:0 0 0 3px rgba(2,132,199,.12)}
+.chips{display:flex;gap:7px;overflow-x:auto;padding:10px 2px 2px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;padding:7px 13px;border-radius:20px;background:#fff;border:1px solid var(--line);color:var(--muted);font-size:12.5px;white-space:nowrap;cursor:pointer;font-weight:600}
+.chip.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+.wrap{padding:12px 12px 0}
+.count{color:var(--muted);font-size:12px;margin:2px 4px 10px}
+.classhdr{font-size:12px;font-weight:700;color:var(--accent);letter-spacing:.5px;margin:16px 4px 8px;text-transform:uppercase}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:9px;overflow:hidden;box-shadow:0 1px 3px rgba(15,23,42,.04)}
+.chead{display:flex;align-items:center;gap:10px;padding:13px 14px;cursor:pointer;list-style:none}
+.chead::-webkit-details-marker{display:none}
+.chead .info{flex:1;min-width:0}
+.dname{font-weight:700;font-size:15px}
+.dsub{color:var(--warn);font-size:11.5px;margin-top:2px;font-weight:600}
+.dprod{color:var(--muted);font-size:11.5px;margin-top:3px}
+.arrow{color:var(--muted);transition:transform .2s;font-size:13px}
+details[open] .arrow{transform:rotate(90deg)}
+.cbody{border-top:1px solid var(--line);padding:6px 12px 12px}
+.rgrp-lbl{font-size:10.5px;color:var(--accent);font-weight:700;margin:8px 2px 4px;letter-spacing:.4px}
+.row{display:flex;gap:9px;padding:8px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:none}
+.tag{flex:0 0 92px;font-size:11px;font-weight:700;padding:5px 7px;border-radius:8px;text-align:center;height:fit-content;line-height:1.3;color:#fff}
+.tag.crcl{background:var(--crcl)}.tag.hd{background:var(--hd)}.tag.std{background:var(--std)}.tag.note{background:var(--warn)}
+.dose{flex:1;font-size:13.5px;white-space:pre-line;word-break:break-word}
+.dose.nd{color:var(--muted);font-style:italic}
+.foot{color:var(--muted);font-size:11px;padding:20px 16px;text-align:center;line-height:1.6}
+.hide{display:none!important}
+.empty{text-align:center;color:var(--muted);padding:40px 20px}
+.dose b{color:var(--warn)}
+</style>
+</head>
+<body>
+<header>
+  <h1>병동 처방 팁 <span class="pill">MOBILE</span></h1>
+  <div class="meta">일반 병동 처방 시 참고 메모</div>
+</header>
+<div class="wrap">
+  <div id="list">
+<div class="classhdr">변비</div>
+<details class="card" open><summary class="chead"><div class="info"><div class="dname">Bedridden 환자의 변비</div><div class="dsub">bulking agent 주의</div><div class="dprod">💊 예: Agio</div></div><div class="arrow">▶</div></summary><div class="cbody"><div class="rgrp">
+<div class="row"><div class="tag std">원인</div><div class="dose">잘 움직이지 않아서 생김 (immobility)
+식이섬유 부족이 원인이 아님</div></div>
+<div class="row"><div class="tag note">주의</div><div class="dose"><b>Agio 같은 bulking agent는 변비를 악화시킬 수 있음</b></div></div>
+</div></div></details>
+  </div>
+</div>
+<div class="foot">본 자료는 참고용이며, 실제 처방은 환자 상태·최신 지침에 따라 판단하십시오.</div>
+</body>
+</html>
